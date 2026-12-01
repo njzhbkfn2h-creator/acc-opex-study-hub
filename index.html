@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accounting &amp; Operational Excellence Study Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <a class="brand" href="#home"><i></i>AccOpEx Study Hub</a>
+    <nav id="nav">
+      <a href="#home" data-r="home">Dashboard</a>
+      <a href="#chapters" data-r="chapters">Chapters</a>
+      <a href="#practice" data-r="practice">Practice</a>
+      <a href="#mock" data-r="mock">Mock exam</a>
+      <a href="#mistakes" data-r="mistakes">Mistakes <span class="badge hide" id="mBadge"></span></a>
+      <a href="#insights" data-r="insights">Strengths &amp; weaknesses</a>
+      <a href="#plan" data-r="plan">Study plan</a>
+      <a href="#cards" data-r="cards">Flashcards</a>
+      <a href="#formulas" data-r="formulas">Formula sheet</a>
+      <a href="#labs" data-r="labs">Labs</a>
+      <a href="#data" data-r="data">Progress data</a>
+      <a href="#" onclick="Tutor.open();return false">Tutor</a>
+    </nav>
+    <form class="search" id="searchForm"><input id="searchIn" type="search" placeholder="Search topics, formulas…" aria-label="Search"></form>
+  </div>
+</header>
+<main id="app"><p class="muted">Loading…</p></main>
+<div id="toast" class="toast hide" role="status"></div>
+<script src="js/chapters.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/generators.js"></script>
+<script src="js/flashcards.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
